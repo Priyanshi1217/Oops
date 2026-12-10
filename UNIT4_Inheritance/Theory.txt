@@ -72,3 +72,56 @@ Benefits and Costs of Inheritance
 Question:
 Q1: Write a C++ program to create a base class person containing name and age. Create a drive class student that inherits person and displays students name,age and roll no.
 Q2: Create a base class employee containing employee id and name. Write a class salary that calculates and displays the employee's annual salary, based on the monthly salary.
+
+
+-------------10 Dec 26-------------
+
+Composition vs Inheritance
+• Inheritance models an "is-a" relationship: a Car is a Vehicle.
+• Composition models a "has-a" relationship: a Car has an Engine.
+• Inheritance reuses and specializes a base-class interface.
+• Composition builds a class by containing objects of other classes.
+• Prefer composition when the relationship is about using a component rather than being a subtype.
+• Composition often gives looser coupling and more flexibility at runtime.
+Rule of thumb: use inheritance for substitution types; use composition for assembled behaviour.
+
+Eg.
+class engine{
+    public:
+    void start(){
+        cout<<"Engine started\n";
+       }
+   };
+   class Car{
+    private:
+    Engine engine;   //Car contains an engine
+    public:
+        void startCar(){
+            engine.start();
+            cout<<"Car is ready \n";
+        }
+    };
+    int main(){
+        Car c;
+        C.startCar();
+}
+
+Key points:
+-Engine is a member of object of Car.
+-Car delegates engine-related work to engine.
+-The engine object's lifetime is tied to the Car in the example.
+-This is a has-a relationship, not an is-a relationship.
+
+-Inheritance and Member Accessibility
+• public members of a base class are accessible to clients through a derived object when inherited publicly.
+• protected members are accessible inside the base class and its derived classes, but not directly by ordinary outside code.
+• private members belong to the base class and are not directly accessible by derived-class member functions.
+• A derived class may use public or protected base-class functions to work with private base data.
+• Inheritance mode (public, protected or private) changes how inherited public/protected members are exposed.
+
+-Destructors in Derived Classes
+• When an object is destroyed, the derived-class destructor body executes first.
+• Then derived-class data members are destroyed in reverse declaration order.
+• Finally, base-class destructors execute in reverse base-construction order.
+• Construction follows base-to-derived order; destruction follows derived-to-base order.
+• If an object may be deleted through a base-class pointer, the base class generally needs a virtual destructor.

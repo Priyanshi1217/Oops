@@ -13,7 +13,6 @@ class calculator{
     }
 };
 int main() {
-	// your code goes here
 calculator c;
 cout<<c.add(2,3)<<endl;
 cout<<c.add(4.5,6.3)<<endl;

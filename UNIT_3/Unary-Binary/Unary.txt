@@ -1,0 +1,23 @@
+UNARY OPERATOR OVERLOADING
+
+A unary operator operates on only one operand. 
+A unary operator act as on a single operand. as a member function it takes zero explicit parameter- the operand is the implicit *this.
+Zero parameter= prefix form
+A dummy integer parameter marks the postfix form.
+Prefix should return by reference (&)
+Postfix must return the old value by copy.
+Common unary set -> +,-,!,~,++,--
+In c++ unary operators can be overloaded by using member function.
+
+Syntax:
+return_type operator++(){
+    //Function body
+}
+++-
+-++ (*this)
+zero parameter=prefix
+
+Write a cpp program to overload the unary operator using member function to change the sign of the data member.
+Write a cpp program to overload the pre increment operator (++) using a member function to increase the value of an object by 1.
+
+ 

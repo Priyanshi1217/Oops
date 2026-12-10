@@ -1,0 +1,12 @@
+
+BINARY OPEARATOR OVERLOADING
+
+A binary operator operates on two operands. It can be operand using member function or friend function.
+Example: +,-,*,/,=
+
+Syntax- Binary operators overloading using member function
+
+return_type Operator+(ClassNameObj){
+    //Function body
+}
+

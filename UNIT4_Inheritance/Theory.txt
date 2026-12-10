@@ -1,0 +1,74 @@
+-------------08 Dec 26-------------
+
+Inheritance:
+    Inheritance is a mechanism in which one class acquires the properties (data members) and behaviors (member functions) of another class.
+    It provides code reusability and establishes a relationship between different classes.
+
+
+Syntax:
+class base{
+   // members of base class
+};
+class derived:visibility_modebase{
+    //members of derived class
+};
+
+
+Program:
+#include <bits/stdc++.h>
+using namespace std;
+class Base {
+public:
+    void show() {
+        cout << "Base class" << endl;
+    }
+};
+class Derived : public Base {
+public:
+    void display() {
+        cout << "Derived class" << endl;
+    }
+};
+int main() {
+    // Inherited member
+    Derived obj;
+    obj.show();     // Base class member
+    obj.display();  // Derived class member
+    return 0;
+}
+
+
+Key points:
+The colon introduces the base-class list.
+•public is the inheritance access mode.
+• A Derived object can call accessible public members of Base.
+• Include the appropriate header and using declaration in a complete program.
+
+
+Forms of Inheritance in C++
+• Single inheritance: one derived class inherits from one base class.
+•  Multilevel inheritance: a class is derived from another derived class.
+•  Multiple inheritance: one derived class inherits from two or more base classes.
+• Hierarchical inheritance: multiple derived classes inherit from the same base class. 
+• Hybrid inheritance: a combination of two or more inheritance forms.
+
+
+-------------09 Dec 26-------------
+
+Benefits and Costs of Inheritance
+• Benefits
+- Promotes reuse of common data and behaviour.
+-Supports extension and specialization of existing classes.
+- Enables runtime polymorphism through virtual functions.
+- Can express clear "is-a" relationships.
+
+• Costs/risks
+- Tight coupling: derived classes depend on base-class design.
+- Changes to a base class can affect many derived classes.
+- Deep hierarchies can be difficult to understand, test and maintain.
+-Incorrect use may expose fragile implementation details.
+
+
+Question:
+Q1: Write a C++ program to create a base class person containing name and age. Create a drive class student that inherits person and displays students name,age and roll no.
+Q2: Create a base class employee containing employee id and name. Write a class salary that calculates and displays the employee's annual salary, based on the monthly salary.

@@ -1,4 +1,4 @@
-//  Function overriding using a base class animal and derived class dog. dedfine a function sound() in both classes to display different sounds.
+//  Function overriding using a base class animal and derived class dog. define a function sound() in both classes to display different sounds.
 
 #include <iostream>
 using namespace std;
